@@ -1,0 +1,6 @@
+screens/
+src/
+vizit-karta/
+.DS_Store
+*.pyc
+__pycache__/
